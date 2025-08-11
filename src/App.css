@@ -1,0 +1,7 @@
+.text-dynamic {
+    color: #1f2937; /* text-gray-900 par défaut */
+  }
+  
+  .night .text-dynamic {
+    color: white;
+  }
